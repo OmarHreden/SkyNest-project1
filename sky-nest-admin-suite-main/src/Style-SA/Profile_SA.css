@@ -1,0 +1,109 @@
+
+.profile-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+
+.profile-avatar {
+    width: 64px;
+    height: 64px;
+    background: #2563eb;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+.profile-name {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.profile-email {
+    color: #4b5563;
+}
+
+.profile-level {
+    color: #374151;
+    font-weight: 500;
+}
+
+
+.profile-form {
+    margin-top: 24px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+@media (min-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+}
+
+
+.form-actions {
+    margin-top: 24px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+}
+
+.btn.edit,
+.btn.save {
+    background: #2563eb;
+    color: white;
+}
+
+.btn.cancel {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+
+.loading {
+    text-align: center;
+    margin-top: 40px;
+}
